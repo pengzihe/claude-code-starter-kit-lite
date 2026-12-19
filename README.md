@@ -12,7 +12,14 @@ Each skill ends with a verification step and lists what it must not do. The poin
 
 ## Install
 
-For all your projects:
+As a Claude Code plugin (easiest), run these in Claude Code:
+
+```
+/plugin marketplace add pengzihe/claude-code-starter-kit-lite
+/plugin install starter-kit-lite@neo-kits
+```
+
+Or copy the skills by hand. For all your projects:
 
 ```sh
 mkdir -p ~/.claude/skills

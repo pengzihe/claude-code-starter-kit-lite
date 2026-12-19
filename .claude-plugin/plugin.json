@@ -1,0 +1,10 @@
+{
+  "name": "starter-kit-lite",
+  "version": "1.0.0",
+  "description": "Three practical Claude Code skills: write PR descriptions, run a pre-commit check, and debug an issue step by step.",
+  "author": { "name": "Neo Kits" },
+  "homepage": "https://github.com/pengzihe/claude-code-starter-kit-lite",
+  "repository": "https://github.com/pengzihe/claude-code-starter-kit-lite",
+  "license": "MIT",
+  "keywords": ["claude-code", "skills", "pull-request", "pre-commit", "debugging"]
+}

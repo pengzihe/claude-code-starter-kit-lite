@@ -1,0 +1,16 @@
+{
+  "name": "neo-kits",
+  "owner": { "name": "Neo Kits" },
+  "metadata": { "description": "Practical Claude Code skills from Neo Kits." },
+  "plugins": [
+    {
+      "name": "starter-kit-lite",
+      "source": "./",
+      "description": "Three practical Claude Code skills: write PR descriptions, run a pre-commit check, and debug an issue step by step.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["claude-code", "skills"],
+      "category": "development"
+    }
+  ]
+}
